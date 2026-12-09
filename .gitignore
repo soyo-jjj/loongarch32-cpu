@@ -1,0 +1,24 @@
+# Vivado / simulator generated files
+*.jou
+*.log
+*.str
+*.wdb
+*.wcfg
+*.vcd
+*.bit
+*.bin
+*.dcp
+*.rpt
+*.Xil/
+xsim.dir/
+.Xil/
+project/
+*.sim/
+*.runs/
+*.cache/
+*.hw/
+*.ip_user_files/
+
+# OS
+Thumbs.db
+.DS_Store
